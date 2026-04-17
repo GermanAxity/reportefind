@@ -1,0 +1,221 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="OrdenAtras" language="java" columnCount="1" pageWidth="612" pageHeight="792" orientation="Landscape" columnWidth="572" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="6d621ae2-0c70-420f-b44d-ad032cbb09c1">
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<query language="sql"><![CDATA[]]></query>
+	<background splitType="Stretch"/>
+	<title height="43" splitType="Stretch">
+		<element kind="image" uuid="ce02b3a6-0285-4a46-9b96-bc7093b62c58" x="450" y="0" width="122" height="30">
+			<expression><![CDATA["chopo.png"]]></expression>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="24035ba5-47b6-4173-99f9-150357f21964" x="231" y="30" width="110" height="12" fontSize="9.0" bold="true">
+			<text><![CDATA[Contrato de Adhesión]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+	</title>
+	<pageHeader height="46" splitType="Stretch">
+		<element kind="staticText" uuid="ddb7e088-dd1a-49fa-bdd2-68a451782aa1" x="0" y="3" width="572" height="12" fontSize="7.0">
+			<text><![CDATA[Contrato Registrado y Aprobado por la PROFECO con No. 20648 CONTRATO DE ADHESIÓN]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="21fe00cc-efd9-4c1d-90e1-e48584aabc51" x="0" y="14" width="572" height="28" fontSize="7.0" hTextAlign="Justified">
+			<text><![CDATA[Contrato de Adhesión para la prestación de servicios Auxiliares de Diagnóstico que celebran por una parte Laboratorio Médico del Chopo, S.A. DE C.V. Representado por SR. SERGIO 
+RAMOS LANDIN (en lo sucesivo denominado como el “Prestador”) y por la otra parte, la persona cuyo nombre aparece en la Orden de Estudios anexa al presente documento (en 
+adelante denominado como el “Usuario”) de conformidad con lo establecido en las siguientees:]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+	</pageHeader>
+	<columnHeader height="130" splitType="Stretch">
+		<element kind="staticText" uuid="be9ad629-0fb6-4cac-aeaf-8892bbee34c0" x="0" y="1" width="110" height="11" fontSize="8.0" bold="true">
+			<text><![CDATA[Cláusulas]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="70bee258-9f3c-4b1d-921f-8932add451e8" x="0" y="12" width="92" height="10" fontSize="7.0" bold="true">
+			<text><![CDATA[PRIMERA.- DEFINICIONES: ]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+		<element kind="staticText" uuid="7ea7775f-3c5a-4521-ba64-2ef65a2facb8" x="92" y="12" width="480" height="10" fontSize="7.0" hTextAlign="Justified">
+			<paragraph tabStopWidth="10"/>
+			<text><![CDATA[ Para los efectos del presente Contrato de Adhesión, los siguientes términos tendrán el significado que a continuación de los mismos se señalan (I) ]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+		</element>
+		<element kind="staticText" uuid="303f2d83-65e3-478e-828d-99cb429affd1" x="0" y="22" width="572" height="83" fontSize="7.0" hTextAlign="Justified">
+			<text><![CDATA[Prestador: Laboratorio Médico del Chopo S.A. DE C.V., una sociedad legalmente constituida y existente de conformidad con las leyes de los Estados Unidos Mexicanos, según consta en la Escritura No. 35328 de fecha 12 de diciembre de 1974, otorgada ante el Lic. Joaquín Talavera Sánchez, titular de la notaria No. 50 del Distrito Federal. Actualmente la sociedad se encuentra registrada en el Registro Público de Comercio del Distrito Federal bajo el folio mercantil número 3644 y existe el amparo de las leyes de los Estados Unidos Mexicanos, con Registro Federal de Contribuyentes LMC-741212-JN6; (II) Usuario: la persona física cuyo nombre, domicilio, teléfono y demás datos aparecen de la orden de estudios anexa al presente documento; (III) Representante: el familiar o la persona que acompaña al usuario en su carácter de Representante legal y firma en representación del Usuario la Orden de Estudios; (IV) Orden de Estudios: documento foliado que aparece anexa al presente Contrato donde se especifican los Servicios Auxiliares de Diagnóstico que se practicarán al Usuario; (V) Establecimiento: cualquiera de los centros de atención al público del prestador; (VI) Servicios Auxiliares de Diagnóstico: los análisis clínicos y de gabinete que ofrece el Prestador al Usuario, cuya lista de precios se encuentra en un lugar visible dentro del establecimiento; (VII) paquetes de servicios: Conjunto de Servicios Auxiliares de Diagnóstico previamente establecido que se ofrece a un precio determinado del usuario.]]></text>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+		</element>
+		<element kind="staticText" uuid="8f4264a3-8d44-4d9d-8c4d-d08b9b9c1004" x="0" y="110" width="130" height="10" fontSize="7.0" bold="true">
+			<text><![CDATA[SEGUNDA.- OBJETO DE CONTRATO:]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+		<element kind="staticText" uuid="fac49425-a215-42da-bc8c-e40001faf4f6" x="130" y="110" width="442" height="10" fontSize="7.0" hTextAlign="Justified">
+			<paragraph tabStopWidth="10"/>
+			<text><![CDATA[El objeto de este Contrato es la prestación de Servicios Auxiliares de Diagnóstico que el usuario solicita del prestador, los cuales se]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+		</element>
+		<element kind="staticText" uuid="69cdc54f-5b6f-4121-9c12-c60425a498a8" x="0" y="120" width="572" height="10" fontSize="7.0" hTextAlign="Justified">
+			<text><![CDATA[especifican en la Orden de Estudios, incluyendo la toma y/o recepción de las muestras necesarias y la entrega de los resultados de Dichos Servicios Auxiliares de Diagnóstico.]]></text>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="508" splitType="Stretch">
+			<element kind="staticText" uuid="dc37b3a0-548b-4bb8-82e3-a4766b11d499" x="0" y="9" width="140" height="10" fontSize="7.0" bold="true">
+				<text><![CDATA[TERCERA.- PAGO DE LOS SERVICIOS:]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="fc378c54-388a-4e15-8b59-cde0c7908227" x="135" y="9" width="436" height="10" fontSize="7.0" hTextAlign="Justified">
+				<paragraph tabStopWidth="10"/>
+				<text><![CDATA[El pago de los Servicios Auxiliares de Diagnóstico se regirá de acuerdo a los siguientes: a) El Usuario al momento de firmar la Orden de ]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+			</element>
+			<element kind="staticText" uuid="819c4bd5-4ec6-488c-ac4d-8ca7375a0b67" x="0" y="19" width="570" height="54" fontSize="7.0" hTextAlign="Justified">
+				<text><![CDATA[Estudios, se obliga a pagar al prestador la totalidad de los Servicios Auxiliares de Diagnóstico o del paquete de servicios realizado; b) Es potestativo del Prestador el recibir pagos parciales; c) Todo pago, ya sea parcial o total, es definitivo y expedirá factura de inmediato al recibirlo, la cual cumplirá con todos requisitos fiscales que señala la Ley de la materia; d) No se entregará resultado de análisis alguno, hasta que la Orden de Estudios correspondiente haya sido pagada; e) El Usuario pagará el precio de los servicios ordenados en moneda nacional. Será potestativo del prestador en recibir pagos en moneda extranjera en cuyo caso dicho pago será en efectivo, con billetes en buen estado, tomándose dicha moneda al tipo de cambio bancario libre de venta en vigor al día de pago; f) El Representante del Usuario se constituye por este medio en obligado solidario del Usuario, en relacional pago de las cantidades que deba saldar el Usuario al Prestador, en los términos de este contrato.]]></text>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="8baff32c-351a-489d-a367-586124e6110c" x="0" y="81" width="130" height="10" fontSize="7.0" bold="true">
+				<text><![CDATA[CUARTA.- PAGO DE LOS SERVICIOS:]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="13069e6a-d957-4c2c-8288-64d5bf3c0311" x="130" y="81" width="442" height="10" fontSize="7.0" hTextAlign="Justified">
+				<paragraph tabStopWidth="10"/>
+				<text><![CDATA[El pago de los Servicios Auxiliares de Diagnóstico se regirá de acuerdo a los siguientes: a) El Usuario al momento de firmar la Orden de ]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+			</element>
+			<element kind="staticText" uuid="65b3e627-19a3-4562-b13c-77449340d3b0" x="0" y="91" width="572" height="54" fontSize="7.0" hTextAlign="Justified">
+				<text><![CDATA[Estudios, se obliga a pagar al prestador la totalidad de los Servicios Auxiliares de Diagnóstico o del paquete de servicios realizado; b) Es potestativo del Prestador el recibir pagos parciales; c) Todo pago, ya sea parcial o total, es definitivo y expedirá factura de inmediato al recibirlo, la cual cumplirá con todos requisitos fiscales que señala la Ley de la materia; d) No se entregará resultado de análisis alguno, hasta que la Orden de Estudios correspondiente haya sido pagada; e) El Usuario pagará el precio de los servicios ordenados en moneda nacional. Será potestativo del prestador en recibir pagos en moneda extranjera en cuyo caso dicho pago será en efectivo, con billetes en buen estado, tomándose dicha moneda al tipo de cambio bancario libre de venta en vigor al día de pago; f) El Representante del Usuario se constituye por este medio en obligado solidario del Usuario, en relacional pago de las cantidades que deba saldar el Usuario al Prestador, en los términos de este contrato.]]></text>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="3859797c-732a-4658-b587-cabcbe42ddeb" x="0" y="155" width="371" height="10" fontSize="7.0" bold="true">
+				<text><![CDATA[QUINTA.- REQUISITOS QUE DEBE CUBRIR EL USUARIO (TOMA DE MUESTRAS Y EJECUCIÓN DE ESTUDIOS): ]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="788bca9a-7a72-4534-b9cc-ab09a0745c74" x="371" y="155" width="200" height="10" fontSize="7.0" hTextAlign="Justified">
+				<paragraph tabStopWidth="10"/>
+				<text><![CDATA[La toma de muestra y ejecución de estudios para la prestación de los]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+			</element>
+			<element kind="staticText" uuid="49353ed5-9dda-4e20-bc91-af9791d0f800" x="0" y="165" width="570" height="90" fontSize="7.0" hTextAlign="Justified">
+				<text><![CDATA[Servicios Auxiliares de Diagnóstico se sujetará a las siguientes condiciones: a) El Prestador dará indicaciones al Usuario o su Representante, según sea el caso, sobre lo que debe hacer para su correcta recolección, y oportuna entrega de las muestras que deberá obtener el Usuario y sobre las condiciones en que deberá presentarse en el establecimiento de que se trate, para la toma de las otras muestras y estudios solicitados; b) El Prestador procederá a la recepción y/o toma de las muestras, una vez que el Usuario o su Representante, haya firmado la orden de estudios; c) El Usuario y su Representante prestaran su mejor colaboración en los términos que por razones profesionales indique al Prestador y acudirán al llamado que les hiciera el Prestador en el caso de que por cualquier cosa se requiera de la obtención de muestras adicionales. La falta de colaboración del 
+Usuario para la obtención de muestras necesarias no es motivo de cancelación de la orden de estudio ni la devolución del pago; d) al firmar la orden de estudios y por ende autorizar al prestador la toma de las muestras necesarias y la realización de los estudios solicitados, el Usuario reconoce que la obtención de las muestras y la realización de estos estudios son un acto medico que causan molestias y puede implicar riesgos. Así mismo, el Usuario reconoce que aunque el personal del prestador esta plenamente capacitado para esta clase de acciones, por circunstancias anatómicas o patológicas del Usuario puede dificultarse la toma de las muestras y el Usuario sufrir mas molestias e incluso lesiones, por ejemplo, hematomas, lo cual es natural en cualquier acto medico, el Usuario se compromete a cumplir con las disposiciones reglamentarias del establecimiento.]]></text>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="373ab48b-6605-426b-9b83-04981a74e7bf" x="0" y="265" width="124" height="10" fontSize="7.0" bold="true">
+				<text><![CDATA[SEXTA.- ENTREGA DE RESULTADO: ]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="30909895-0883-4b12-97ac-c47a029a1a40" x="125" y="265" width="445" height="10" fontSize="7.0" hTextAlign="Justified">
+				<paragraph tabStopWidth="10"/>
+				<text><![CDATA[Considerando las necesidades del Usuario, los tiempos variables de los procesos analíticos, el Prestador entregara al Usuario los resultados de ]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="5fb6c14e-b6b7-4514-8eee-af031f71a552" x="0" y="275" width="570" height="30" fontSize="7.0" hTextAlign="Justified">
+				<text><![CDATA[los Servicios Auxiliares de Diagnóstico ordenados ala brevedad posible, informándole la fecha y hora de entrega al obtener todas las muestras necesarias y practicarse los estudios correspondientes. Sin embargo, en el caso de estudios de gabinete, el Prestador podrá hacer una interpretación de las imágenes, trazos y registros, sin que esta constituya un diagnostico o interpretación definitiva, pues corresponde al medico tratante su diagnostico e interpretación.]]></text>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="1805d3d7-fcf0-4ee3-81e9-a2632c3abe37" x="0" y="315" width="190" height="10" fontSize="7.0" bold="true">
+				<text><![CDATA[SÉPTIMA.- CANCELACIÓN DE ORDENES DE ESTUDIOS:]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="2790ac91-2c58-4936-8cdd-0ec6d6c80477" x="192" y="315" width="380" height="10" fontSize="7.0" hTextAlign="Justified">
+				<paragraph tabStopWidth="10"/>
+				<text><![CDATA[El Usuario o su representante entiende y acepta que el Prestador empieza a incurrir en gastos operativos en el momento en]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="c3c60ad1-a98e-4307-8888-4668141933d8" x="0" y="324" width="570" height="28" fontSize="7.0" hTextAlign="Justified">
+				<text><![CDATA[que recibe cualquier muestra o prepara los materiales desechables para la toma de esta, por lo que solamente la orden relativa a un análisis para el cual no se entrego muestra alguna o no se indico el procedimiento de la toma de la primera muestra. Excepto al no erogarse gasto alguno se reintegrara el anticipo otorgado en su totalidad, por lo que debe haber alguna erogación esta debe ser previamente comprobable.]]></text>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="b191770e-bf86-4dcb-8027-202bdf27aa0b" x="1" y="361" width="178" height="10" fontSize="7.0" bold="true">
+				<text><![CDATA[OCTAVA. RESPONSABILIDADES DEL PRESTADOR:]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="5c2c9236-51c2-401b-8432-14a4b28842a6" x="182" y="361" width="388" height="10" fontSize="7.0" hTextAlign="Justified">
+				<paragraph tabStopWidth="10"/>
+				<text><![CDATA[a) el Prestador esta obligado al resarcimiento del daño causado al usuario por cualquier inexactitud en un resultado de]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="d05ce9f8-20d2-434d-8e75-deff9a509acb" x="1" y="371" width="570" height="72" fontSize="7.0" hTextAlign="Justified">
+				<text><![CDATA[laboratorio, únicamente cuando dicho daño sea comprobable, y el Usuario o su Representante presente prueba fehaciente de descuido o negligencia del Prestador, y de que este no adopto las medidas idóneas para evitar el error o corregirlo en el momento de que dicho error se sospecho por el Prestador o por el medico tratante del Usuario; En consideración a lo anterior. a) el Usuario acepta que su medico o una persona capacitada puede ser el aval de dicha reclamación, que conoce el caso clínico y tiene la preparación profesional necesaria, es quien esta capacitado para evaluar, la exactitud de cualquier resultado de laboratorio y sus circunstancias clínicas; b) en caso de falta de colaboración del Usuario en 
+la toma de muestras o de no acatamiento por su parte de las instrucciones dadas por el Prestador para la recolección de las muestras que el usuario debiera entregar, o cuando la muestra no resultara idónea por causa de fuerza mayor, el Prestador no será responsable de posible inexactitud de los resultados de los análisis. En todo caso, la responsabilidad 
+del Prestador quedara limitada ala repetición de los Servicios Auxiliares de Diagnóstico contratados sin menos cavo de que exista responsabilidad civil o penal; c) en caso de aclaración o queja será acudida con la Srita. Coordinadora responsable de la Unidad.]]></text>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="8219194c-6a72-4b7f-a620-21076c79d01b" x="0" y="451" width="240" height="10" fontSize="7.0" bold="true">
+				<text><![CDATA[NOVENA.- RESGUARDO DE OBJETOS PERSONALES DEL USUARIO: ]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="86fafe1a-8b67-443e-9639-7393a4e5737c" x="240" y="451" width="330" height="10" fontSize="7.0" hTextAlign="Justified">
+				<paragraph tabStopWidth="10"/>
+				<text><![CDATA[El Prestador solamente se hará responsable de los objetos, bienes o valores que el Usuario entregue en]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="bbe36c25-b647-4b47-9dc5-9e4b044ad4e6" x="0" y="460" width="572" height="10" fontSize="7.0" hTextAlign="Justified">
+				<text><![CDATA[resguardo ala persona autorizada por el Prestador.]]></text>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="staticText" uuid="50cf7257-551e-4f62-89c8-f6655f9ad7d1" x="1" y="479" width="140" height="10" fontSize="7.0" bold="true">
+				<text><![CDATA[DÉCIMA.- JURIDICCION Y COPETENCIA:]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="6dbd8d50-c4f8-4085-b989-6ece46f23c81" x="141" y="479" width="432" height="10" fontSize="7.0" hTextAlign="Justified">
+				<paragraph tabStopWidth="10"/>
+				<text><![CDATA[Para todo lo relativo ala interpretación y cumplimiento de este contrato, las partes se someten irrevocablemente a las leyes y tribunales ]]></text>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.tabStopWidth" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="staticText" uuid="8e3ca321-66ba-431d-98e7-d29a868a6ded" x="1" y="488" width="570" height="20" fontSize="7.0" hTextAlign="Justified">
+				<text><![CDATA[competentes en el Distrito Federal y a la Procuraduría Federal Del Consumidor según el articulo 24 Fracción 15 renunciando expresamente a cualquier fuero que pudiere corresponderles por su domicilio presente o por cualquier otra razón.]]></text>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.FreeLayout"/>
+		</band>
+	</detail>
+	<pageFooter height="19" splitType="Stretch">
+		<element kind="staticText" uuid="526a32f0-ea69-44f4-8883-5374c42c4ba6" x="0" y="4" width="30" height="11" fontSize="7.0" bold="true">
+			<text><![CDATA[Rev.000]]></text>
+		</element>
+		<element kind="staticText" uuid="2289c7ce-ea5d-40ec-a8f7-3662ef3c258b" x="520" y="4" width="52" height="11" fontSize="7.0" bold="true">
+			<text><![CDATA[FOR-GSU-003]]></text>
+		</element>
+	</pageFooter>
+</jasperReport>
